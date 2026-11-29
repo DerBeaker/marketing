@@ -27,7 +27,7 @@ Nur was für Anwender sichtbar ist; keine Preise; nichts behaupten, was nicht im
 | Kalender-Abo: Termine der Generalinspektionen im eigenen Kalender (Admin, Prüfer, Kunden) | 0.14.26 | |
 | Überhöhung im Prüfbericht als Schnittzeichnung | 0.14.23 | |
 | Ersatz-Typenschild aus der Anlage heraus erstellen | 0.14.21 | |
-| Berichtsdesigns Klassisch, Modern, Kompakt, Editorial + Farbschemata; Firma wählt | 0.14.0 | 16.12. Karussell |
+| Berichtsdesigns Klassisch, Modern (Kacheln), Kompakt (Formular), Premium (Magazin; intern „editorial“) + Farbschemata; Firma wählt | 0.14.0 | 16.12. Karussell |
 | Grafiken zu den Rechnungen im Bericht, Berichtsvorlagen der Firma | 0.13.86 | |
 | Doppelanlagen (LFA und Fett), gemeinsamer Schlammfang, Überhöhung je Schlammfang | 0.14.8–10 | |
 | Einbauteile aus der 3D-Aufnahme (Prallblech, Koaleszenz, Schwimmer) als Vorschlag | 0.14.10/13 | |

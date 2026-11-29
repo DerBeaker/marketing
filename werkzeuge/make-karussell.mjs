@@ -53,7 +53,7 @@ const KARUSSELLS = {
     { foto: F + 'abscheider-leer.jpg', kicker: '1 · Klassisch', titel: 'Klar und ruhig.', text: 'Der bewährte Prüfbericht.', geraet: 'material/screens/abscheiderblick-design-klassisch.jpg', art: 'blatt' },
     { foto: F + 'stativ-schacht.jpg', kicker: '2 · Modern', titel: 'Auf einen Blick.', text: 'Ergebnis groß, Daten in Karten.', geraet: 'material/screens/abscheiderblick-design-modern.jpg', art: 'blatt' },
     { foto: F + 'schwimmer.jpg', kicker: '3 · Kompakt', titel: 'Dicht gepackt.', text: 'Viel Inhalt auf wenig Seiten.', geraet: 'material/screens/abscheiderblick-design-kompakt.jpg', art: 'blatt' },
-    { foto: F + 'abscheider-leiter.jpg', kicker: '4 · Editorial', titel: 'Mit Charakter.', text: 'Deckblatt wie aus dem Magazin.', geraet: 'material/screens/abscheiderblick-design-editorial.jpg', art: 'blatt' },
+    { foto: F + 'abscheider-leiter.jpg', kicker: '4 · Premium', titel: 'Mit Charakter.', text: 'Deckblatt wie aus dem Magazin.', geraet: 'material/screens/abscheiderblick-design-editorial.jpg', art: 'blatt' },
     { ende: { zeile: 'Vier Designs.<br>Deine Farbe.', unter: 'fünf Farbschemata oder die eigene Firmenfarbe' } },
   ] },
 };
