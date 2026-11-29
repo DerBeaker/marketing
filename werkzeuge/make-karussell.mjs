@@ -56,6 +56,14 @@ const KARUSSELLS = {
     { foto: F + 'abscheider-leiter.jpg', kicker: '4 · Premium', titel: 'Mit Charakter.', text: 'Deckblatt wie aus dem Magazin.', geraet: 'material/screens/abscheiderblick-design-editorial.jpg', art: 'blatt' },
     { ende: { zeile: 'Vier Designs.<br>Deine Farbe.', unter: 'fünf Farbschemata oder die eigene Firmenfarbe' } },
   ] },
+  // AbscheiderBlick: drei Neuerungen (0.14.21–0.14.26); Bilder aus werkzeuge/screens-abscheiderblick-bericht.mjs
+  abscheiderblick_neu: { th: 'abscheiderblick', folien: [
+    { foto: F + 'tankstelle-nacht.jpg', pos: '15% 50%', kicker: 'Neu in AbscheiderBlick', titel: 'Drei Dinge,<br>die Zeit sparen.', text: 'Wischen 👉', gross: true },
+    { foto: F + 'abscheider-blau.jpg', kicker: '1 · Kalender-Abo', titel: 'Termine im<br>eigenen Kalender.', text: 'Generalinspektionen und Mängelfristen in Outlook, Google Kalender oder iPhone – aktualisiert sich selbst.', gross: true },
+    { foto: F + 'abscheider-leer.jpg', kicker: '2 · Ersatz-Typenschild', titel: 'Schild fehlt?', text: 'PDF in Originalgröße, mit den Angaben aus der Generalinspektion.', geraet: 'material/screens/abscheiderblick-typenschild.jpg', art: 'karte' },
+    { foto: F + 'stativ-schacht.jpg', kicker: '3 · Überhöhung', titel: 'Als Schnitt<br>im Bericht.', text: 'Man sieht sofort, ob sie reicht.', geraet: 'material/screens/abscheiderblick-ueberhoehung.jpg', art: 'karte' },
+    { ende: { zeile: 'Generalinspektion.<br>Ohne Zettelkram.', unter: 'für Einzelanwender kostenlos · Teams mit Pro' } },
+  ] },
 };
 const NAME = process.argv[2];
 const K = KARUSSELLS[NAME]; if (!K) throw new Error(`Unbekanntes Karussell (${Object.keys(KARUSSELLS).join(', ')})`);
@@ -72,6 +80,7 @@ const CSS = `*{margin:0;box-sizing:border-box}body{width:${W}px;height:${H}px;ov
   .tablet{position:absolute;bottom:70px;left:90px;right:90px;background:#111827;border-radius:36px;padding:18px;box-shadow:0 40px 100px rgba(0,0,0,.7);transform:rotate(-2deg)}
   .tablet img{width:100%;display:block;border-radius:20px}
   .blatt{position:absolute;bottom:-230px;right:90px;width:660px;background:#fff;padding:12px;box-shadow:0 40px 100px rgba(0,0,0,.7);transform:rotate(4deg)}.blatt img{width:100%;display:block}
+  .karte{position:absolute;bottom:110px;left:60px;right:60px;background:#fff;padding:14px;border-radius:14px;box-shadow:0 40px 100px rgba(0,0,0,.7);transform:rotate(-2deg)}.karte img{width:100%;display:block}
   .nr{position:absolute;bottom:40px;left:70px;font-size:30px;font-weight:700;opacity:.85}
   .ende{position:absolute;inset:0;background:radial-gradient(900px 800px at 50% 40%,${th.hg[0]},${th.hg[1]} 58%,${th.hg[2]});display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px}
   .ende .m{font-size:64px;font-weight:800}.ende .z{font-size:76px;font-weight:800;line-height:1.15;margin-top:60px}.ende .u{font-size:36px;margin-top:30px;opacity:.9}

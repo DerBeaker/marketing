@@ -443,7 +443,18 @@ const REELS = {
     { clip: U + 'VID-20250403-WA0000.mp4', dauer: 3.2, opt: { start: 31, zoom: 0.0005, dunkel: 0.1, weich: 2 }, text: await geraet('m4.png', 'material/screens/abscheider3d-liegend-schnitt.jpg', 'Mit Einbauteilen', 'Prallblech.<br>Tauchrohr.', { art: 'tablet', breite: 1000, top: 940, drehen: -2 }), ueber: 'fadeblack' },
     { bild: await endkarte('Kostenlos.<br>Ohne Anmeldung.', { unter: 'im Browser · auch offline', knopf: 'Link in der Bio' }), dauer: 3.2, zoom: 0.0005 },
   ]; },
+  schachtblickneu: async () => { TH = THEMEN.schachtblick; const U = 'material/umtec/'; return [
+    { clip: U + 'VID-20241219-WA0003.mp4', dauer: 2.4, opt: { start: 1, zoom: 0.0009 }, text: await png('s1.png', text('Schachtblick', 'Das ist<br>neu.')), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250331-WA0025.mp4', dauer: 3.0, opt: { start: 5, zoom: 0.0005, dunkel: 0.06, weich: 2 }, text: await geraet('s2.png', 'app-tiefe-dialog.jpg', 'Neu', 'Nach Tiefe<br>filtern.', { art: 'handy', breite: 520, top: 640, drehen: -2 }), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250109-WA0011.mp4', dauer: 3.0, opt: { start: 2, zoom: 0.0005, dunkel: 0.06, weich: 2 }, text: await geraet('s3.png', 'app-tiefe.jpg', 'Über 3 Meter?', 'Auf einen<br>Blick.', { art: 'handy', breite: 520, top: 640, drehen: 2 }), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250331-WA0027.mp4', dauer: 3.2, opt: { start: 5, zoom: 0.0005, dunkel: 0.06, weich: 2 }, text: await geraet('s4.png', 'app-aufmass.jpg', 'Neu', 'Aufmaß für<br>die Woche.', { art: 'handy', breite: 520, top: 640, drehen: -2 }), ueber: 'fadeblack' },
+    { bild: await endkarte('Kostenlos<br>im Browser.', { unter: 'ohne Installation · auch offline', knopf: 'Link in der Bio' }), dauer: 3.2, zoom: 0.0005 },
+  ]; },
   // ---- Storys (9:16, ca. 9 s, ohne Ton; Link-Sticker setzt Manuel in der Instagram-App)
+  storyweihnachten: async () => { TH = THEMEN.mmse; const F = 'material/umtec/_reel/'; return [
+    { foto: F + 'stollen.jpg', dauer: 3.0, opt: { quer: 0.5, zoom: 0.0008 }, text: await png('x1.png', text('24. Dezember', 'Heute bleibt<br>der Deckel zu.')), ueber: 'fadeblack' },
+    { bild: await endkarte('Frohe Weihnachten.<br>Bleibt dicht. 🎄', { unter: 'Manuel von MMSE Software', knopf: 'Bis 2027' }), dauer: 4.0, zoom: 0.0005 },
+  ]; },
   storyabscheider: async () => { TH = THEMEN.abscheiderblick; const F = 'material/umtec/_reel/'; return [
     { foto: F + 'tankstelle-tag.jpg', dauer: 2.6, opt: { quer: 0.12, zoom: 0.0009 }, text: await png('sa1.png', text('Wusstest du?', 'Alle 5 Jahre<br>General-<br>inspektion.')), ueber: 'smoothleft' },
     { foto: F + 'abscheider-koaleszenz.jpg', dauer: 3.2, opt: { quer: 0.5, zoom: 0.0006 }, text: await geraet('sa2.png', '/home/user/gi-tool/app/willkommen/bilder/handy-start.webp', 'AbscheiderBlick', 'erinnert<br>dich dran.', { art: 'handy', breite: 500, top: 640, drehen: -2 }), ueber: 'fadeblack' },
