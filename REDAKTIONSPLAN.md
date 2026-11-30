@@ -70,9 +70,13 @@ November: 15 Feed-Termine + 3 Storys (12., 19., 24.11.) = 18 (Obergrenze erreich
 | Mi 16.12. | 18:00 | Karussell (6) | AbscheiderBlick | **Neu:** vier Berichtsdesigns, Farbschemata | posts/abscheiderblick_designs/ | eingeplant |
 | Do 17.12. | 18:00 | Story | Schachtblick | Trickfilm mit neuer Stimme (Manuel) | cartoon-schachtblick | eingeplant |
 | Sa 19.12. | 10:00 | Reel | Abscheider 3D | **Neu:** halber Konus, liegender Tank, Einbauteile | reel-abscheider3dneu | eingeplant |
+| Mo 21.12. | 18:00 | Reel | Schachtblick | **Neu:** Tiefenfilter in Liste und Karte, Aufmaß für einen Zeitraum | reel-schachtblickneu | eingeplant |
+| Mi 23.12. | 18:00 | Karussell (5) | AbscheiderBlick | **Neu:** Kalender-Abo, Ersatz-Typenschild, Überhöhung als Schnittzeichnung | posts/abscheiderblick_neu/ | eingeplant |
+| Do 24.12. | 10:00 | Story | MMSE | Weihnachtsgruß „Bleibt dicht.“ | reel-storyweihnachten | eingeplant |
+| Sa 26.12. | 10:00 | Reel | MMSE | Vier Apps (lief am 10.12. nur als Story) | reel-mmseumtec | eingeplant |
 | Mo 14.12. | 18:00 | – | – | ab hier Sonntagsplanung (läuft seit 20.11. in Manuels Sitzung mit Repo-Zugriff) | – | Automatik |
 
-Dezember bis 20.12.: 11 Beiträge (8 Feed + 3 Storys). Trickfilme SpülBlick (28.11.) und AbscheiderBlick (07.12.) am 25.11. mit neuer Stimme ausgetauscht. Vorgemerkt: Manuels 60-s-Video.
+Dezember bis 27.12.: 15 Beiträge (11 Feed + 4 Storys). Berichtsdesign-Karussell am 29.11. berichtigt (viertes Design heißt „Premium“). Trickfilme SpülBlick (28.11.) und AbscheiderBlick (07.12.) am 25.11. mit neuer Stimme ausgetauscht. Vorgemerkt: Manuels 60-s-Video.
 
 ## Reels erzeugen
 

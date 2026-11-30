@@ -9,24 +9,26 @@ Nur was für Anwender sichtbar ist; keine Preise; nichts behaupten, was nicht im
 | App | Repo (Branch) | Stand (Commit, Datum, Version) |
 |---|---|---|
 | Schachtblick | Schachtinspektions-Tool (claude/determined-galileo-7q6w1z) | 723c1f6 · 23.11.2026 · 0.10.6 |
-| AbscheiderBlick | gi-tool (main) | 0120ecb · 24.11.2026 · 0.14.26 |
+| AbscheiderBlick | gi-tool (main) | a8b585b · 28.11.2026 · 0.14.30 |
 | Abscheider 3D | abscheider-3d-tool (main) | 1ffac5a · 12.11.2026 |
 | SpülBlick | spuelblick (main) | 0730c00 · 19.11.2026 · Version 51 |
 
 ## Schachtblick
 | Neu | seit | verwendet |
 |---|---|---|
-| Aufmaß für ein Datum oder einen Zeitraum (heute, 7 Tage, von–bis) | 19.11. | |
-| Schachtliste und Karte nach Tiefe filtern oder farbig markieren | 19.11. | |
+| Aufmaß für ein Datum oder einen Zeitraum (heute, 7 Tage, von–bis) | 19.11. | 21.12. Reel |
+| Schachtliste und Karte nach Tiefe filtern oder farbig markieren | 19.11. | 21.12. Reel |
 | Lage am Umfang „umlaufend“ in Protokoll, Bericht und Skizze | 0.10.3 | |
 | DWA-M 150: Knotenaufbaudaten je Bauteil, Variante DWA wie im Merkblatt | 0.10.5/6 | |
 
 ## AbscheiderBlick
 | Neu | seit | verwendet |
 |---|---|---|
-| Kalender-Abo: Termine der Generalinspektionen im eigenen Kalender (Admin, Prüfer, Kunden) | 0.14.26 | |
-| Überhöhung im Prüfbericht als Schnittzeichnung | 0.14.23 | |
-| Ersatz-Typenschild aus der Anlage heraus erstellen | 0.14.21 | |
+| Kalender-Abo: Termine der Generalinspektionen im eigenen Kalender (Admin, Prüfer, Kunden) | 0.14.26 | 23.12. Karussell |
+| Überhöhung im Prüfbericht als Schnittzeichnung | 0.14.23 | 23.12. Karussell |
+| Ersatz-Typenschild aus der Anlage heraus erstellen | 0.14.21 | 23.12. Karussell |
+| Prüfungsübersicht: alle Prüfungen als Tabelle, sortieren, filtern, CSV | 0.14.24 | |
+| Anbindung an AquaDP 5 (Protokoll ansehen, Bericht daraus) – **noch nicht bewerben**: kein „Was ist neu“-Eintrag in der App, fremder Produktname; erst nach Manuels Freigabe | 0.14.27–30 | – |
 | Berichtsdesigns Klassisch, Modern (Kacheln), Kompakt (Formular), Premium (Magazin; intern „editorial“) + Farbschemata; Firma wählt | 0.14.0 | 16.12. Karussell |
 | Grafiken zu den Rechnungen im Bericht, Berichtsvorlagen der Firma | 0.13.86 | |
 | Doppelanlagen (LFA und Fett), gemeinsamer Schlammfang, Überhöhung je Schlammfang | 0.14.8–10 | |
@@ -57,4 +59,4 @@ Nur was für Anwender sichtbar ist; keine Preise; nichts behaupten, was nicht im
 
 ## Frische Screens
 
-`node werkzeuge/screens-spuelblick.mjs <ordner> <liste.csv>` (Büro, Excel-Import; Testserver des App-Repos), `node werkzeuge/screens-berichtsdesigns.mjs` (Musterbericht je Design), Abscheider 3D: `gi-tool/app/3d/index.html` über einen lokalen Webserver öffnen, Vorlage wählen, 3D-Ansicht und Schnitt fotografieren (→ `material/screens/abscheider3d-konus*.jpg`, `-liegend*.jpg`).
+`node werkzeuge/screens-spuelblick.mjs <ordner> <liste.csv>` (Büro, Excel-Import; Testserver des App-Repos), `node werkzeuge/screens-berichtsdesigns.mjs` (Musterbericht je Design), `node werkzeuge/screens-abscheiderblick-bericht.mjs <ordner>` (Seite mit Überhöhungs-Schnitt, Ersatz-Typenschild), Schachtblick: `php -S 127.0.0.1:8391 -t app` im App-Repo, „Demo ansehen“, Chip „Tiefe“ bzw. `#/p/<id>/export` fotografieren (→ `material/schachtblick/bilder/app-tiefe*.jpg`, `app-aufmass.jpg`), Abscheider 3D: `gi-tool/app/3d/index.html` über einen lokalen Webserver öffnen, Vorlage wählen, 3D-Ansicht und Schnitt fotografieren (→ `material/screens/abscheider3d-konus*.jpg`, `-liegend*.jpg`).
