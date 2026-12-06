@@ -8,6 +8,8 @@ description: Leitfaden für den Instagram-Account @mmse.software.moldan von MMSE
 Ein Account für alle Apps von MMSE Software Engineering (Manuel Moldan, Freigericht). Seit 04.11.2026 heißt er **@mmse.software.moldan** (vorher @schachtblick.app). Ziel: Fachleute aus Abwasser und Entwässerung kennen die Apps und probieren sie aus.
 
 
+> **Neuer Container (06.12.2026 passiert):** Die Sitzung kann einen frischen Container bekommen. Dann fehlt alles, was nicht im Repo liegt: `material/umtec/` (Rohclips und die vorbereiteten Fotos in `_reel/`), `.cache/` (Manuels Stimmprobe, piper-Modell, gesprochene Zeilen), die venvs für Chatterbox/piper und `node_modules` in den App-Repos. Vor dem Rendern prüfen (`ls material/umtec .cache`); fehlt etwas: UMTEC-Material aus dem Drive-Ordner „UMTEC ARBEITS VIDEOS UND FOTOS“ neu holen (Freigabe per Link nötig), Fotos neu vorbereiten (Logos/Kennzeichen verpixeln), Manuel um das Sprachmemo bitten, venv nach Anleitung unten neu anlegen. Eingeplante Beiträge sind nicht betroffen (Medien liegen bei Metricool).
+
 > **Immer aktuell (Manuel, 26.11.2026):** Die Apps ändern sich ständig. Vor jeder Planung und vor jedem neuen Beitrag die App-Repos holen (`/home/user/Schachtinspektions-Tool`, `gi-tool`, `abscheider-3d-tool`, `spuelblick`: `git fetch`, `git merge --ff-only`, nur lesen), `NEUES-IN-DEN-APPS.md` fortschreiben und neue Features in die Beiträge einfließen lassen: pro Woche möglichst **ein Beitrag zu einer Neuerung**, Screens frisch aus dem aktuellen Stand (lokaler Demo-Server bzw. Bilder der Willkommensseiten), Fakten in den Produktzeilen unten nachziehen. Schon eingeplante Beiträge prüfen, ob Text oder Screen noch stimmen.
 
 ## Rolle dieser Sitzung (fest vereinbart)

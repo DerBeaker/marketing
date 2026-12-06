@@ -8,8 +8,8 @@ Nur was für Anwender sichtbar ist; keine Preise; nichts behaupten, was nicht im
 
 | App | Repo (Branch) | Stand (Commit, Datum, Version) |
 |---|---|---|
-| Schachtblick | Schachtinspektions-Tool (claude/determined-galileo-7q6w1z) | 723c1f6 · 23.11.2026 · 0.10.6 |
-| AbscheiderBlick | gi-tool (main) | a8b585b · 28.11.2026 · 0.14.30 |
+| Schachtblick | Schachtinspektions-Tool (claude/determined-galileo-7q6w1z) | e1647b1 · 01.12.2026 · 0.10.7 |
+| AbscheiderBlick | gi-tool (main) | 6920f7d · 03.12.2026 · 0.14.31 |
 | Abscheider 3D | abscheider-3d-tool (main) | 1ffac5a · 12.11.2026 |
 | SpülBlick | spuelblick (main) | 0730c00 · 19.11.2026 · Version 51 |
 
@@ -19,6 +19,7 @@ Nur was für Anwender sichtbar ist; keine Preise; nichts behaupten, was nicht im
 | Aufmaß für ein Datum oder einen Zeitraum (heute, 7 Tage, von–bis) | 19.11. | 21.12. Reel |
 | Schachtliste und Karte nach Tiefe filtern oder farbig markieren | 19.11. | 21.12. Reel |
 | Lage am Umfang „umlaufend“ in Protokoll, Bericht und Skizze | 0.10.3 | |
+| PDF-Protokoll schreibt Inspektionsanfang und -ende aus | 0.10.7 | |
 | DWA-M 150: Knotenaufbaudaten je Bauteil, Variante DWA wie im Merkblatt | 0.10.5/6 | |
 
 ## AbscheiderBlick
@@ -27,6 +28,7 @@ Nur was für Anwender sichtbar ist; keine Preise; nichts behaupten, was nicht im
 | Kalender-Abo: Termine der Generalinspektionen im eigenen Kalender (Admin, Prüfer, Kunden) | 0.14.26 | 23.12. Karussell |
 | Überhöhung im Prüfbericht als Schnittzeichnung | 0.14.23 | 23.12. Karussell |
 | Ersatz-Typenschild aus der Anlage heraus erstellen | 0.14.21 | 23.12. Karussell |
+| Ersatz-Typenschild auch über das Menü der Anlage und direkt aus dem GI-Datenblatt („Typenschild vorhanden: nein“) | 0.14.31 | passt zum Karussell 23.12. |
 | Prüfungsübersicht: alle Prüfungen als Tabelle, sortieren, filtern, CSV | 0.14.24 | |
 | Anbindung an AquaDP 5 (Protokoll ansehen, Bericht daraus) – **noch nicht bewerben**: kein „Was ist neu“-Eintrag in der App, fremder Produktname; erst nach Manuels Freigabe | 0.14.27–30 | – |
 | Berichtsdesigns Klassisch, Modern (Kacheln), Kompakt (Formular), Premium (Magazin; intern „editorial“) + Farbschemata; Firma wählt | 0.14.0 | 16.12. Karussell |
