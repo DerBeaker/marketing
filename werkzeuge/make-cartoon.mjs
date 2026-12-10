@@ -41,15 +41,15 @@ const FILME = {
     bilder: { dicht: 'material/screens/abscheider3d-dichtheit.jpg', zustand: gi('handy-zustand'), bemessung: gi('handy-bemessung'), bericht: gi('bericht-1'), pc: gi('pc-pruefung') },
     stimmen: { gerd: { pitch: 0.78, tempo: 1.05, ref: 'manuel', ex: 1.1, vs: 'A lively middle-aged German man, energetic and funny, warm slightly rough voice, speaks with enthusiasm', vsSeed: 11, vsKlon: true }, kai: { pitch: 1.22, tempo: 1.12, ref: 'mann', ex: 0.85, cbPitch: 1.06, vs: 'A young German man, relaxed and friendly, clear confident voice', vsSeed: 31 }, jule: { pitch: 1.42, tempo: 1.12, ref: 'frau', ex: 0.8, vs: 'A young German woman, bright, confident and cheerful voice, speaks clearly', vsSeed: 23 } },
     zeilen: [
-      [1.0, 'gerd', 'Vamos, Generalinspektion! Zuerst kommt die Dichtheitsprüfung.'], [5.0, 'gerd', 'Die Sonde rein, den Pegel ablesen und aufschreiben.'],
-      [8.1, 'gerd', 'Zwei Komma vier drei eins. Oder drei vier zwei eins?', '2,431 … oder 3,421?'],
+      [1.0, 'gerd', 'Auf geht es zur Generalinspektion! Zuerst kommt die Dichtheitsprüfung.', 'Vamos, Generalinspektion! Zuerst die Dichtheitsprüfung.'], [5.0, 'gerd', 'Ich hänge die Sonde hinein und schreibe den Pegel auf.'],
+      [8.1, 'gerd', 'Zwei Komma vier drei eins. Oder drei vier zwei eins?', '2,431 … oder 3,421?', 3],
       [11.3, 'gerd', 'Dach, Hof, Abläufe und Zapfsäulen, alles muss ich mir merken.'], [15.0, 'gerd', 'Wie groß war noch mal das Dach?'],
       [16.6, 'gerd', 'Und abends tippe ich alles in die Tabelle.'], [18.8, 'gerd', 'Der Akku ist leer. Ay, caramba!', 'Akku leer. Caramba!'],
-      [21.6, 'kai', 'Die Sonde rein, Pegel eintragen. Die Wasserbilanz rechnet die App.', 'Sonde rein, Pegel eintragen. Die Wasserbilanz rechnet die App.'],
+      [21.6, 'kai', 'Ich hänge die Sonde hinein und trage den Pegel ein. Die Wasserbilanz rechnet die App.', 'Sonde rein, Pegel eintragen. Die Wasserbilanz rechnet die App.'],
       [27.0, 'kai', 'Ich messe mit dem Laser, und es steht direkt in der Bemessung.'], [30.4, 'kai', 'Ich muss mir nichts merken und brauche keinen Zettel.'],
       [33.3, 'kai', 'Die Bemessung kommt mit Rechenweg, die Mängel mit Frist.'], [37.3, 'kai', 'Eine Pause ist gar kein Problem.', 'Pause? Kein Problem.'],
       [39.3, 'kai', 'Auf der Couch mache ich weiter und schließe ab. Fertig!'], [42.8, 'jule', 'Und das Büro hat den Bericht schon.', 'Und das Büro hat den Bericht schon.', 5],
-      [45.4, 'gerd', 'Ich such noch die Dachfläche, amigos.'],
+      [45.4, 'gerd', 'Ich suche immer noch die Dachfläche, amigos.'],
     ],
     geraeusche: (G) => { G.motor(0, 2.4); G.bremse(2.3); G.klonk(4.6); G.saugen(5.3, 0.9); G.piu(6.5); G.kritzeln(6.7, 1.0); G.pop(7.4);
       [10.9, 12.0, 13.0, 13.9, 14.8].forEach((t) => G.pop(t)); G.tippen(16.4, 2.2); [18.0, 18.2, 18.4].forEach((t) => G.piu(t)); G.posaune(19.0);
