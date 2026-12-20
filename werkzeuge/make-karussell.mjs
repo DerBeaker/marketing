@@ -64,6 +64,15 @@ const KARUSSELLS = {
     { foto: F + 'stativ-schacht.jpg', kicker: '3 · Überhöhung', titel: 'Als Schnitt<br>im Bericht.', text: 'Man sieht sofort, ob sie reicht.', geraet: 'material/screens/abscheiderblick-ueberhoehung.jpg', art: 'karte' },
     { ende: { zeile: 'Generalinspektion.<br>Ohne Zettelkram.', unter: 'für Einzelanwender kostenlos · Teams mit Pro' } },
   ] },
+  // Jahresrückblick 2026: was in den vier Apps neu kam (Fotos jr-*.jpg aus FOTOS, siehe UMTEC-KATALOG.md)
+  jahr2026: { th: 'mmse', folien: [
+    { foto: F + 'jr-kanal.jpg', kicker: 'MMSE Software', titel: '2026.<br>Das kam neu.', text: 'Vier Apps, ein Jahr 👉', gross: true },
+    { foto: F + 'jr-schacht.jpg', kicker: 'Schachtblick', titel: 'Nach Tiefe<br>filtern.', text: 'Dazu das Aufmaß für jeden Zeitraum.', geraet: 'material/schachtblick/bilder/app-tiefe.jpg' },
+    { foto: F + 'jr-abscheider.jpg', kicker: 'AbscheiderBlick', titel: 'Vier Berichts-<br>designs.', text: 'Plus Kalender-Abo und Stärkeabscheider.', geraet: 'material/screens/abscheiderblick-design-modern.jpg', art: 'blatt' },
+    { foto: F + 'jr-behaelter.jpg', kicker: 'Abscheider 3D', titel: 'Halber Konus,<br>liegender Tank.', text: 'Und Vorlagen zum Speichern.', geraet: 'material/screens/abscheider3d-konus-schnitt.jpg', art: 'karte' },
+    { foto: F + 'jr-rohr.jpg', kicker: 'SpülBlick', titel: 'Projekte ohne<br>ISYBAU.', text: 'Haltungen aus der Excel-Liste.', geraet: 'material/screens/spuelblick-excel.jpg', art: 'karte' },
+    { ende: { zeile: 'Danke für 2026.<br>Weiter geht’s.', unter: 'alle Apps im Browser · auch offline' } },
+  ] },
 };
 const NAME = process.argv[2];
 const K = KARUSSELLS[NAME]; if (!K) throw new Error(`Unbekanntes Karussell (${Object.keys(KARUSSELLS).join(', ')})`);

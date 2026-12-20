@@ -450,10 +450,29 @@ const REELS = {
     { clip: U + 'VID-20250408-WA0012.mp4', dauer: 3.2, opt: { start: 3, zoom: 0.0005, dunkel: 0.06, weich: 2 }, text: await geraet('s4.png', 'app-aufmass.jpg', 'Neu', 'Aufmaß für<br>die Woche.', { art: 'handy', breite: 520, top: 640, drehen: -2 }), ueber: 'fadeblack' },
     { bild: await endkarte('Kostenlos<br>im Browser.', { unter: 'ohne Installation · auch offline', knopf: 'Link in der Bio' }), dauer: 3.2, zoom: 0.0005 },
   ]; },
+  // ---- Woche 28.12.2026–02.01.2027: unverbrauchte Clips (material/UMTEC-KATALOG.md)
+  abscheiderblickstaerke: async () => { TH = THEMEN.abscheiderblick; const U = 'material/umtec/'; return [
+    { clip: U + 'VID-20250410-WA0023.mp4', dauer: 2.4, opt: { start: 8, zoom: 0.0009, verpixeln: [[0, 0.02, 0.4, 0.11]] }, text: await png('t1.png', text('Neu in AbscheiderBlick', 'Stärke-<br>abscheider.')), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250207-WA0015.mp4', dauer: 3.0, opt: { start: 21, zoom: 0.0005, dunkel: 0.1, weich: 2 }, text: await geraet('t2.png', 'material/screens/abscheider3d-staerke.jpg', 'Eigene Anlagenart', 'Nach<br>DWA-M 167-6.', { art: 'tablet', breite: 880, top: 780, drehen: -2 }), ueber: 'smoothleft' },
+    { clip: U + 'VID-20240724-WA0014.mp4', dauer: 3.0, opt: { start: 36, zoom: 0.0005, dunkel: 0.1, weich: 2 }, text: await geraet('t3.png', 'material/screens/abscheider3d-staerke-schnitt.jpg', 'Im 3D-Editor', 'Mit eigenen<br>Vorlagen.', { art: 'tablet', breite: 1000, top: 900, drehen: 2 }), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250417-WA0004.mp4', dauer: 3.0, opt: { start: 0.4, zoom: 0.0005, dunkel: 0.1, weich: 2 }, text: await geraet('t4.png', 'material/screens/abscheider3d-waschanlage.jpg', 'Auch neu', 'Waschanlagen mit<br>Wasseraufbereitung.', { art: 'tablet', breite: 880, top: 820, drehen: -2 }), ueber: 'fadeblack' },
+    { bild: await endkarte('Generalinspektion.<br>Ohne Zettelkram.', { unter: 'für Einzelanwender kostenlos', knopf: 'Link in der Bio' }), dauer: 3.2, zoom: 0.0005 },
+  ]; },
+  spuelblickzopf: async () => { TH = THEMEN.spuelblick; const U = 'material/umtec/'; return [
+    { clip: U + 'VID-20241031-WA0018.mp4', dauer: 2.6, opt: { start: 3, zoom: 0.0009 }, text: await png('z1.png', text('Kennst du?', 'Der Zopf<br>des Grauens.')), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250407-WA0002.mp4', dauer: 2.4, opt: { start: 5, zoom: 0.0009 }, text: await png('z2.png', text('Dann heißt es', 'Spülen.')), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250416-WA0014.mp4', dauer: 3.0, opt: { start: 19, zoom: 0.0005, dunkel: 0.08, weich: 2 }, text: await geraet('z3.png', sbBild('liste-960.webp'), 'SpülBlick', 'Haltung<br>antippen.', { art: 'handy', breite: 600, top: 760, drehen: -3 }), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250331-WA0024.mp4', dauer: 3.0, opt: { start: 2, zoom: 0.0005, dunkel: 0.1, weich: 2 }, text: await geraet('z4.png', 'material/screens/spuelblick-erfassen.jpg', 'Erfassen', 'Auch mit<br>Handschuhen.', { art: 'tablet', breite: 980, top: 860, drehen: 2 }), ueber: 'fadeblack' },
+    { bild: await endkarte('Neues Jahr.<br>Weniger Zettel.', { unter: '14 Tage kostenlos testen', knopf: 'Link in der Bio' }), dauer: 3.2, zoom: 0.0005 },
+  ]; },
   // ---- Storys (9:16, ca. 9 s, ohne Ton; Link-Sticker setzt Manuel in der Instagram-App)
   storyweihnachten: async () => { TH = THEMEN.mmse; const F = 'material/umtec/_reel/'; return [
     { foto: F + 'stollen.jpg', dauer: 3.0, opt: { quer: 0.5, zoom: 0.0008 }, text: await png('x1.png', text('24. Dezember', 'Heute bleibt<br>der Deckel zu.')), ueber: 'fadeblack' },
     { bild: await endkarte('Frohe Weihnachten.<br>Bleibt dicht. 🎄', { unter: 'Manuel von MMSE Software', knopf: 'Bis 2027' }), dauer: 4.0, zoom: 0.0005 },
+  ]; },
+  storysilvester: async () => { TH = THEMEN.mmse; const U = 'material/umtec/'; return [
+    { clip: U + 'VID-20250227-WA0001.mp4', dauer: 3.0, opt: { start: 0.5, zoom: 0.0008 }, text: await png('y1.png', text('31. Dezember', 'Guten<br>Rutsch!')), ueber: 'fadeblack' },
+    { bild: await endkarte('Aber nicht<br>in den Schacht. 🎆', { unter: 'Manuel von MMSE Software', knopf: 'Bis 2027' }), dauer: 4.0, zoom: 0.0005 },
   ]; },
   storyabscheider: async () => { TH = THEMEN.abscheiderblick; const F = 'material/umtec/_reel/'; return [
     { foto: F + 'tankstelle-tag.jpg', dauer: 2.6, opt: { quer: 0.12, zoom: 0.0009 }, text: await png('sa1.png', text('Wusstest du?', 'Alle 5 Jahre<br>General-<br>inspektion.')), ueber: 'smoothleft' },
