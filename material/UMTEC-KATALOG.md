@@ -46,13 +46,13 @@ Stand: 240 Videos, 598 Fotos (14.12.2026). Fotos sind noch nicht nach Motiven so
 | Datei | Länge | verwendet |
 |---|---|---|
 | `DP GI/VID-20250403-WA0007.mp4` | 10 s |  |
-| `Smartphone/VID-20250207-WA0015.mp4` | 28 s |  |
+| `Smartphone/VID-20250207-WA0015.mp4` | 28 s | 28.12.2026 Reel AbscheiderBlick |
 | `VIDEOS/VID-20250410-WA0005.mp4` | 3 s | bis 12/2026 in 3 Reel(s) |
 | `VIDEOS/VID-20250410-WA0018.mp4` | 7 s | bis 12/2026 in 2 Reel(s) |
 | `VIDEOS/VID-20250410-WA0019.mp4` | 42 s | bis 12/2026 in 2 Reel(s) |
 | `VIDEOS/VID-20250410-WA0020.mp4` | 25 s | bis 12/2026 in 1 Reel(s) |
 | `VIDEOS/VID-20250410-WA0022.mp4` | 11 s | 19.12.2026 Reel Abscheider 3D |
-| `VIDEOS/VID-20250410-WA0023.mp4` | 52 s |  |
+| `VIDEOS/VID-20250410-WA0023.mp4` | 52 s | 28.12.2026 Reel AbscheiderBlick |
 
 ## Schacht von oben und innen
 
@@ -94,8 +94,8 @@ Stand: 240 Videos, 598 Fotos (14.12.2026). Fotos sind noch nicht nach Motiven so
 | Datei | Länge | verwendet |
 |---|---|---|
 | `Smartphone/VID-20240704-WA0006.mp4` | 22 s | 21.12.2026 Reel Schachtblick |
-| `Smartphone/VID-20240724-WA0014.mp4` | 68 s |  |
-| `Smartphone/VID-20250227-WA0001.mp4` | 6 s |  |
+| `Smartphone/VID-20240724-WA0014.mp4` | 68 s | 28.12.2026 Reel AbscheiderBlick |
+| `Smartphone/VID-20250227-WA0001.mp4` | 6 s | 31.12.2026 Story |
 
 ## Begehbarer Kanal, Stollen, Arbeiter im Kanal
 
@@ -147,7 +147,7 @@ Stand: 240 Videos, 598 Fotos (14.12.2026). Fotos sind noch nicht nach Motiven so
 | Datei | Länge | verwendet |
 |---|---|---|
 | `Smartphone/VID-20241001-WA0007.mp4` | 3 s |  |
-| `Smartphone/VID-20241031-WA0018.mp4` | 18 s |  |
+| `Smartphone/VID-20241031-WA0018.mp4` | 18 s | 02.01.2027 Reel SpülBlick |
 | `Smartphone/VID-20250109-WA0028.mp4` | 10 s | bis 12/2026 in 1 Reel(s) |
 
 ## Bedienpult, Steuerung, Monitor im TV-Wagen
@@ -158,7 +158,7 @@ Stand: 240 Videos, 598 Fotos (14.12.2026). Fotos sind noch nicht nach Motiven so
 | `Smartphone/VID-20250207-WA0004.mp4` | 37 s |  |
 | `Smartphone/VID-20250207-WA0014.mp4` | 75 s |  |
 | `Smartphone/VID-20250207-WA0016.mp4` | 23 s |  |
-| `Smartphone/VID-20250331-WA0024.mp4` | 11 s |  |
+| `Smartphone/VID-20250331-WA0024.mp4` | 11 s | 02.01.2027 Reel SpülBlick |
 
 ## Fahrerhaus
 
@@ -181,7 +181,7 @@ Stand: 240 Videos, 598 Fotos (14.12.2026). Fotos sind noch nicht nach Motiven so
 |---|---|---|
 | `Smartphone/VID-20250403-WA0000.mp4` | 126 s | bis 12/2026 in 4 Reel(s) |
 | `VIDEOS/VID-20250417-WA0003.mp4` | 6 s |  |
-| `VIDEOS/VID-20250417-WA0004.mp4` | 4 s |  |
+| `VIDEOS/VID-20250417-WA0004.mp4` | 4 s | 28.12.2026 Reel AbscheiderBlick |
 | `VIDEOS/VID-20250417-WA0005.mp4` | 10 s |  |
 | `VIDEOS/VID-20250417-WA0006.mp4` | 11 s |  |
 | `VIDEOS/VID-20250417-WA0007.mp4` | 10 s |  |
@@ -193,8 +193,8 @@ Stand: 240 Videos, 598 Fotos (14.12.2026). Fotos sind noch nicht nach Motiven so
 |---|---|---|
 | `Smartphone/VID-20250331-WA0027.mp4` | 23 s | bis 12/2026 in 2 Reel(s) |
 | `Smartphone/VID-20250331-WA0028.mp4` | 15 s | bis 12/2026 in 1 Reel(s) |
-| `VIDEOS/Schon benutzt/VID-20250407-WA0002.mp4` | 32 s |  |
-| `VIDEOS/VID-20250416-WA0014.mp4` | 24 s |  |
+| `VIDEOS/Schon benutzt/VID-20250407-WA0002.mp4` | 32 s | 02.01.2027 Reel SpülBlick |
+| `VIDEOS/VID-20250416-WA0014.mp4` | 24 s | 02.01.2027 Reel SpülBlick |
 
 ## NICHT VERWENDEN (Personen ohne bekannte Einwilligung, fremde Firma, privat)
 
@@ -264,3 +264,14 @@ Stand: 240 Videos, 598 Fotos (14.12.2026). Fotos sind noch nicht nach Motiven so
 | `VIDEOS/VID-20250331-WA0031.mp4` | 16 s |  |
 | `VIDEOS/VID-20250412-WA0008.mp4` | 18 s |  |
 | `VIDEOS/VID-20250417-WA0000.mp4` | 54 s |  |
+
+
+## Fotos (verwendet)
+
+| Datei | verwendet |
+|---|---|
+| `FOTOS/IMG-20241030-WA0019.jpg` | 30.12.2026 Karussell Jahresrückblick |
+| `FOTOS/IMG-20241022-WA0026.jpg` | 30.12.2026 Karussell Jahresrückblick |
+| `FOTOS/20241203_145815.jpg` | 30.12.2026 Karussell Jahresrückblick |
+| `FOTOS/20250206_110053.jpg` | 30.12.2026 Karussell Jahresrückblick |
+| `FOTOS/20250217_100234.jpg` | 30.12.2026 Karussell Jahresrückblick |

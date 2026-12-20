@@ -9,9 +9,9 @@ Nur was für Anwender sichtbar ist; keine Preise; nichts behaupten, was nicht im
 | App | Repo (Branch) | Stand (Commit, Datum, Version) |
 |---|---|---|
 | Schachtblick | Schachtinspektions-Tool (claude/determined-galileo-7q6w1z) | 2cb6abe · 08.12.2026 · 0.10.8 |
-| AbscheiderBlick | gi-tool (main) | 708680e · 11.12.2026 · 0.14.36 |
-| Abscheider 3D | abscheider-3d-tool (main) | 73d9bb3 · 11.12.2026 |
-| SpülBlick | spuelblick (main) | 0730c00 · 19.11.2026 · Version 51 |
+| AbscheiderBlick | gi-tool (main) | 22470aa · 16.12.2026 · 0.14.43 |
+| Abscheider 3D | abscheider-3d-tool (main) | 077b4ea · 14.12.2026 |
+| SpülBlick | spuelblick (main) | 45d84b1 · 14.12.2026 · Version 52 |
 
 ## Schachtblick
 | Neu | seit | verwendet |
@@ -28,8 +28,10 @@ Nur was für Anwender sichtbar ist; keine Preise; nichts behaupten, was nicht im
 | Kalender-Abo: Termine der Generalinspektionen im eigenen Kalender (Admin, Prüfer, Kunden) | 0.14.26 | 23.12. Karussell |
 | Überhöhung im Prüfbericht als Schnittzeichnung | 0.14.23 | 23.12. Karussell |
 | Ersatz-Typenschild aus der Anlage heraus erstellen | 0.14.21 | 23.12. Karussell |
-| **Stärkeabscheider als eigene Anlagenart** (Merkblatt DWA-M 167-6), mit eigenen 3D-Vorlagen und Anordnung | 0.14.34–36 | |
-| 3D-Aufbauten mit Wasseraufbereitung (Waschanlagen) als Beispielvorlagen | 0.14.33/36 | |
+| **Stärkeabscheider als eigene Anlagenart** (Merkblatt DWA-M 167-6), mit eigenen 3D-Vorlagen und Anordnung | 0.14.34–36 | 28.12. Reel |
+| 3D-Aufbauten mit Wasseraufbereitung (Waschanlagen) als Beispielvorlagen | 0.14.33/36 | 28.12. Reel |
+| 3D-Editor: eingezogener Aufsatz mit eigener Deckenplatte, im Grundriss beschriftet | 0.14.37/38 | |
+| Abrechnung über FaktuMoldan (nur Betreiber-Bereich, nichts für Nutzer – nicht bewerben) | 0.14.42 | – |
 | Ersatz-Typenschild auch über das Menü der Anlage und direkt aus dem GI-Datenblatt („Typenschild vorhanden: nein“) | 0.14.31 | passt zum Karussell 23.12. |
 | Prüfungsübersicht: alle Prüfungen als Tabelle, sortieren, filtern, CSV | 0.14.24 | |
 | Anbindung an AquaDP 5 (Protokoll ansehen, Bericht daraus) – **noch nicht bewerben**: kein „Was ist neu“-Eintrag in der App, fremder Produktname; erst nach Manuels Freigabe | 0.14.27–30 | – |
@@ -46,6 +48,7 @@ Nur was für Anwender sichtbar ist; keine Preise; nichts behaupten, was nicht im
 ## Abscheider 3D
 | Neu | seit | verwendet |
 |---|---|---|
+| Eingezogener Aufsatz: kleinerer Durchmesser auf der Deckenplatte, im Grundriss beschriftet | 14.12. | |
 | Vorlagen: Waschanlagen mit Wasseraufbereitung; Stärkeabscheider als eigene Anlagenart (DWA-M 167-6) | 11.12. | |
 | Halber (exzentrischer) Konus in Modell, Schnitt, Draufsicht | 12.11. | 19.12. Reel |
 | Einbauteile: Prallblech, Einlauftopf, Tauchbogen; liegender Tank | 07.11. | 19.12. Reel |
