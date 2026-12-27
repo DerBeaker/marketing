@@ -73,6 +73,14 @@ const KARUSSELLS = {
     { foto: F + 'jr-rohr.jpg', kicker: 'SpülBlick', titel: 'Projekte ohne<br>ISYBAU.', text: 'Haltungen aus der Excel-Liste.', geraet: 'material/screens/spuelblick-excel.jpg', art: 'karte' },
     { ende: { zeile: 'Danke für 2026.<br>Weiter geht’s.', unter: 'alle Apps im Browser · auch offline' } },
   ] },
+  // AbscheiderBlick 0.14.44: E-Mail ans Büro bei Mängeln aus Eigenkontrolle/Wartung (Fotos jk-*.jpg aus FOTOS)
+  abscheiderblick_kontrolle: { th: 'abscheiderblick', folien: [
+    { foto: F + 'jk-schwimmer.jpg', kicker: 'Eigenkontrolle', titel: 'Schwimmer<br>defekt?', text: 'Das Büro weiß es sofort 👉', gross: true },
+    { foto: F + 'jk-innen1.jpg', kicker: '1 · Vor Ort', titel: 'Kontrolle<br>am Handy.', text: 'Der Sachkundige hakt Punkt für Punkt ab.', geraet: GI + 'handy-anlage.webp' },
+    { foto: F + 'jk-innen2.jpg', kicker: '2 · Mangel gefunden', titel: 'Abschließen.<br>Fertig.', text: 'Die Beanstandung steht in der Kontrolle.', gross: true },
+    { foto: F + 'jk-kugel.jpg', kicker: '3 · Neu', titel: 'E-Mail<br>ans Büro.', text: 'Mit Kunde, Anlage und allen Beanstandungen. Einschalten unter „Erinnerungen“.', gross: true },
+    { ende: { zeile: 'Kein Mangel<br>geht unter.', unter: 'Eigenkontrolle und Wartung mit AbscheiderBlick' } },
+  ] },
 };
 const NAME = process.argv[2];
 const K = KARUSSELLS[NAME]; if (!K) throw new Error(`Unbekanntes Karussell (${Object.keys(KARUSSELLS).join(', ')})`);

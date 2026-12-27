@@ -465,6 +465,21 @@ const REELS = {
     { clip: U + 'VID-20250331-WA0024.mp4', dauer: 3.0, opt: { start: 2, zoom: 0.0005, dunkel: 0.1, weich: 2 }, text: await geraet('z4.png', 'material/screens/spuelblick-erfassen.jpg', 'Erfassen', 'Auch mit<br>Handschuhen.', { art: 'tablet', breite: 980, top: 860, drehen: 2 }), ueber: 'fadeblack' },
     { bild: await endkarte('Neues Jahr.<br>Weniger Zettel.', { unter: '14 Tage kostenlos testen', knopf: 'Link in der Bio' }), dauer: 3.2, zoom: 0.0005 },
   ]; },
+  // ---- Woche 04.–09.01.2027
+  schachtblickschritte: async () => { TH = THEMEN.schachtblick; const U = 'material/umtec/'; return [
+    { clip: U + 'VID-20240628-WA0018.mp4', dauer: 2.4, opt: { start: 2, zoom: 0.0009 }, text: await png('h1.png', text('Schachtblick', 'Deckel auf.<br>App auf.')), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250331-WA0019.mp4', dauer: 3.0, opt: { start: 0.8, zoom: 0.0005, dunkel: 0.06, weich: 2 }, text: await geraet('h2.png', 'app-foto.jpg', 'Schritt 1', 'Foto von<br>oben.', { art: 'handy', breite: 520, top: 640, drehen: -2 }), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250320-WA0012.mp4', dauer: 3.0, opt: { start: 13, zoom: 0.0005, dunkel: 0.06, weich: 2 }, text: await geraet('h3.png', 'app-befunde.jpg', 'Schritt 2', 'Befunde<br>kodieren.', { art: 'handy', breite: 520, top: 640, drehen: 2 }), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250417-WA0003.mp4', dauer: 3.0, opt: { start: 2.4, zoom: 0.0005, dunkel: 0.08, weich: 2 }, text: await geraet('h4.png', 'app-aufbau.jpg', 'Schritt 3', 'Aufbau<br>in 3D.', { art: 'handy', breite: 520, top: 640, drehen: -2 }), ueber: 'fadeblack' },
+    { bild: await endkarte('Protokoll<br>auf Knopfdruck.', { unter: 'kostenlos im Browser · auch offline', knopf: 'Link in der Bio' }), dauer: 3.2, zoom: 0.0005 },
+  ]; },
+  abscheider3dpruefung: async () => { TH = THEMEN.abscheider3d; const U = 'material/umtec/'; return [
+    { clip: U + 'VID-20250410-WA0021.mp4', dauer: 2.4, opt: { start: 14, zoom: 0.0009 }, text: await png('g1.png', text('Dichtheitsprüfung', 'Deckel auf.<br>Wasser rein.')), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250327-WA0002.mp4', dauer: 3.0, opt: { start: 5, zoom: 0.0005, dunkel: 0.1, weich: 2 }, text: await geraet('g2.png', 'material/screens/abscheider3d-dichtheit.jpg', 'Anhang A', 'Pegel<br>eintragen.', { art: 'handy', breite: 520, top: 640, drehen: -2 }), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250410-WA0006.mp4', dauer: 3.0, opt: { start: 7, zoom: 0.0005, dunkel: 0.1, weich: 2 }, text: await geraet('g3.png', 'material/screens/abscheider3d-schnitt.jpg', 'Längsschnitt', 'Auf<br>Knopfdruck.', { art: 'tablet', breite: 960, top: 880, drehen: 2 }), ueber: 'smoothleft' },
+    { clip: U + 'VID-20250403-WA0004.mp4', dauer: 3.0, opt: { start: 1.2, zoom: 0.0005, dunkel: 0.1, weich: 2 }, text: await geraet('g4.png', 'material/screens/abscheider3d-draufsicht.jpg', 'Am Ende', 'Draufsicht<br>und PDF.', { art: 'tablet', breite: 960, top: 880, drehen: -2 }), ueber: 'fadeblack' },
+    { bild: await endkarte('Kostenlos.<br>Ohne Anmeldung.', { unter: 'im Browser · auch offline', knopf: 'Link in der Bio' }), dauer: 3.2, zoom: 0.0005 },
+  ]; },
   // ---- Storys (9:16, ca. 9 s, ohne Ton; Link-Sticker setzt Manuel in der Instagram-App)
   storyweihnachten: async () => { TH = THEMEN.mmse; const F = 'material/umtec/_reel/'; return [
     { foto: F + 'stollen.jpg', dauer: 3.0, opt: { quer: 0.5, zoom: 0.0008 }, text: await png('x1.png', text('24. Dezember', 'Heute bleibt<br>der Deckel zu.')), ueber: 'fadeblack' },
