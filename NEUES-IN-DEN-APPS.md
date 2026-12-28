@@ -9,7 +9,7 @@ Nur was für Anwender sichtbar ist; keine Preise; nichts behaupten, was nicht im
 | App | Repo (Branch) | Stand (Commit, Datum, Version) |
 |---|---|---|
 | Schachtblick | Schachtinspektions-Tool (claude/determined-galileo-7q6w1z) | 2cb6abe · 08.12.2026 · 0.10.8 |
-| AbscheiderBlick | gi-tool (main) | 22470aa · 16.12.2026 · 0.14.43 |
+| AbscheiderBlick | gi-tool (main) | fe02504 · 22.12.2026 · 0.14.45 |
 | Abscheider 3D | abscheider-3d-tool (main) | 077b4ea · 14.12.2026 |
 | SpülBlick | spuelblick (main) | 45d84b1 · 14.12.2026 · Version 52 |
 
@@ -30,6 +30,7 @@ Nur was für Anwender sichtbar ist; keine Preise; nichts behaupten, was nicht im
 | Ersatz-Typenschild aus der Anlage heraus erstellen | 0.14.21 | 23.12. Karussell |
 | **Stärkeabscheider als eigene Anlagenart** (Merkblatt DWA-M 167-6), mit eigenen 3D-Vorlagen und Anordnung | 0.14.34–36 | 28.12. Reel |
 | 3D-Aufbauten mit Wasseraufbereitung (Waschanlagen) als Beispielvorlagen | 0.14.33/36 | 28.12. Reel |
+| E-Mail an den Firmen-Admin, wenn eine Eigenkontrolle oder Wartung mit Mängeln abgeschlossen wird (einschalten unter „Erinnerungen“) | 0.14.44/45 | 06.01. Karussell |
 | 3D-Editor: eingezogener Aufsatz mit eigener Deckenplatte, im Grundriss beschriftet | 0.14.37/38 | |
 | Abrechnung über FaktuMoldan (nur Betreiber-Bereich, nichts für Nutzer – nicht bewerben) | 0.14.42 | – |
 | Ersatz-Typenschild auch über das Menü der Anlage und direkt aus dem GI-Datenblatt („Typenschild vorhanden: nein“) | 0.14.31 | passt zum Karussell 23.12. |
